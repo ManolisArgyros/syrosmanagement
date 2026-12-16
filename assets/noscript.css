@@ -1,0 +1,8 @@
+/* Χωρίς JavaScript: το μενού του κινητού φαίνεται πάντα ως λίστα και τα κουμπιά που χρειάζονται JS κρύβονται. */
+@media (max-width: 900px) {
+  #kyrio-menou:not(.anoixto) { display: flex; position: static; box-shadow: none; padding: 0 0 12px; flex-direction: row; flex-wrap: wrap; gap: 0 18px; max-height: none; background: transparent; }
+  #kyrio-menou a { min-height: 44px; font-size: 1rem; }
+  .kefalida .plaisio { flex-wrap: wrap; }
+  .kefalida { position: relative; }
+}
+.menou-koumpi, [data-evresi-anoigma], .kylisi-koumpia { display: none !important; }
