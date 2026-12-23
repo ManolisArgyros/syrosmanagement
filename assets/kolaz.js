@@ -55,7 +55,7 @@
     var deixe = function (n) {
       cur = Math.max(0, Math.min(li.length - 1, n));
       li.forEach(function (x, i) { x.classList.toggle("energo", i === cur); x.classList.toggle("perase", i < cur); });
-      st.textContent = "Βήμα " + (cur + 1) + " από " + li.length;
+      st.textContent = d.documentElement.lang === "en" ? "Step " + (cur + 1) + " of " + li.length : "Βήμα " + (cur + 1) + " από " + li.length;
       k.querySelector('[data-v="-1"]').disabled = cur === 0;
       k.querySelector('[data-v="1"]').disabled = cur === li.length - 1;
     };
